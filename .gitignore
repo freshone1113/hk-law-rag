@@ -1,0 +1,58 @@
+.DS_Store
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Node dependencies and builds
+node_modules/
+ui/node_modules/
+dist/
+ui/dist/
+
+# Editor and OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Runtime logs
+*.log
+logs/
+
+# Local vector databases and generated storage
+milvus_lite_data/
+poc/chroma_db/
+poc/demo/milvus_lite_data/
+poc/demo/volumes/
+poc/demo/hk_law_milvus_data/
+
+# Large generated retrieval artifacts
+*.pkl
+poc/demo/hk_law_langchain_docs.jsonl
+poc/demo/hk_law_en_model/
+
+# Binary/model artifacts
+*.bin
+*.safetensors
+*.tmp
+*.dll
+*.exe
+*.lzma
+*.md5
+
+# Generated diagnostic output
+poc/demo/test_results_*.json
+poc/demo/vector_insert_report.csv
